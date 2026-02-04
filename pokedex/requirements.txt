@@ -1,0 +1,14 @@
+# Pokedex - Python dependencies
+# Install with:  pip install -r requirements.txt
+
+Pillow>=9.0
+
+# --- Raspberry Pi hardware (only needed on Pi) ---
+# Uncomment these when deploying to hardware:
+# st7735>=0.0.4
+# RPi.GPIO>=0.7.0
+# spidev>=3.5
+
+# --- Desktop emulator (only needed for testing) ---
+# Uncomment this for desktop emulator mode:
+# pygame>=2.1
